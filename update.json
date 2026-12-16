@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "packageName": "com.naqaa.naqaa_app",
-  "versionCode": 26,
-  "versionName": "1.0.25",
-  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v1.0.25/naqaa-1.0.25.apk",
-  "sha256": "e7c808c296e91138da6eea1392315d9acb917fcd132d08af5d9c7dc179085624",
-  "sizeBytes": 94236240,
+  "versionCode": 27,
+  "versionName": "1.0.26",
+  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v1.0.26/naqaa-1.0.26.apk",
+  "sha256": "0e5687de9d808cbee13912677f9a60ff46bd6dc39c12e2be957cbe665faf9123",
+  "sizeBytes": 94089625,
   "minSdk": 24,
-  "notes": "مشهد البالونة للقطة، صوت سمكة المهرج، دوسة طويلة تخفي الزراير في الشورتس، والتطبيق بقى أصغر",
+  "notes": "الشورتس رجعت تحمّل الفيديوهات اللي بتضيفها، والفيديو بيظهر كامل بمقاسه من غير ما يتقص",
   "mandatory": false,
-  "publishedAt": "2026-11-14T14:17:40Z"
+  "publishedAt": "2026-12-16T14:23:14Z"
 }
