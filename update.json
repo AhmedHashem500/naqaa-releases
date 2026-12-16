@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "packageName": "com.naqaa.naqaa_app",
-  "versionCode": 27,
-  "versionName": "1.0.26",
-  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v1.0.26/naqaa-1.0.26.apk",
-  "sha256": "0e5687de9d808cbee13912677f9a60ff46bd6dc39c12e2be957cbe665faf9123",
+  "versionCode": 28,
+  "versionName": "1.0.27",
+  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v1.0.27/naqaa-1.0.27.apk",
+  "sha256": "c9b55f8de3793ac864fe430e8c05b1167d043a68f27a2804f1e820cd41fe46ad",
   "sizeBytes": 94089625,
   "minSdk": 24,
-  "notes": "الشورتس رجعت تحمّل الفيديوهات اللي بتضيفها، والفيديو بيظهر كامل بمقاسه من غير ما يتقص",
+  "notes": "الفيديو اللي بتضيفه في الشورتس بيظهر على طول، وقوايم يوتيوب رجعت تشتغل وتتحمّل",
   "mandatory": false,
-  "publishedAt": "2026-12-16T14:23:14Z"
+  "publishedAt": "2026-12-16T14:48:08Z"
 }
