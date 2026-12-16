@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "packageName": "com.naqaa.naqaa_app",
-  "versionCode": 29,
-  "versionName": "1.0.28",
-  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v1.0.28/naqaa-1.0.28.apk",
-  "sha256": "42e44718254eb6919ba08a9bdb9bd89706b10c385950b8837cb796cdade3a3d6",
-  "sizeBytes": 94089625,
+  "versionCode": 30,
+  "versionName": "1.0.29",
+  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v1.0.29/naqaa-1.0.29.apk",
+  "sha256": "697a75568edefb41b9a35b9173a9bbe903f3d2c8f22e8726350f24e147013d26",
+  "sizeBytes": 94356398,
   "minSdk": 24,
-  "notes": "الشورتس: الفيديوهات الجديدة بتتحمّل وبتظهر حتى لو يوتيوب اتأخر في الرد",
+  "notes": "الشورتس وقوايم يوتيوب بقوا بيحمّلوا بنفس محرك برنامج Seal، فالفيديوهات بتنزل وبتشتغل",
   "mandatory": false,
-  "publishedAt": "2026-12-16T15:08:47Z"
+  "publishedAt": "2026-12-16T15:48:09Z"
 }
