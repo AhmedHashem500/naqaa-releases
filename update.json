@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "packageName": "com.naqaa.naqaa_app",
-  "versionCode": 31,
-  "versionName": "1.0.30",
-  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v1.0.30/naqaa-1.0.30.apk",
-  "sha256": "2d9632246d9358ae8fab0b867a1b44b5c8a9a3ee5245369327b885ce63df4f5c",
-  "sizeBytes": 94356450,
+  "versionCode": 32,
+  "versionName": "1.0.31",
+  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v1.0.31/naqaa-1.0.31.apk",
+  "sha256": "89f1bb760abaf8211813f7ddd42e91649c12e2a92d3d34ad6296f4f34e488d3f",
+  "sizeBytes": 94356874,
   "minSdk": 24,
-  "notes": "التطبيق بيدوّر على التحديثات كل ما يتفتح، والشورتس وقوايم يوتيوب بيحمّلوا بمحرك Seal",
+  "notes": "تحميل الشورتس بقى أسرع بكتير",
   "mandatory": false,
-  "publishedAt": "2026-12-16T16:04:20Z"
+  "publishedAt": "2026-12-16T17:11:47Z"
 }
