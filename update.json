@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "packageName": "com.naqaa.naqaa_app",
-  "versionCode": 32,
-  "versionName": "1.0.31",
-  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v1.0.31/naqaa-1.0.31.apk",
-  "sha256": "89f1bb760abaf8211813f7ddd42e91649c12e2a92d3d34ad6296f4f34e488d3f",
-  "sizeBytes": 94356874,
+  "versionCode": 35,
+  "versionName": "2.0.0",
+  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v2.0.0/naqaa-2.0.0.apk",
+  "sha256": "dcd29df2662c367bd1fe57e331c5f27db9e22ebb53ff637d6129938f257e0db3",
+  "sizeBytes": 134442421,
   "minSdk": 24,
-  "notes": "تحميل الشورتس بقى أسرع بكتير",
+  "notes": "شكل جديد لكل الشاشات، بداية جديدة، أصوات جديدة، والحيوانات اتجددت",
   "mandatory": false,
-  "publishedAt": "2026-12-16T17:11:47Z"
+  "publishedAt": "2026-12-24T12:50:42Z"
 }
