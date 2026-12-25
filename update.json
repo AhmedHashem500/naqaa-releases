@@ -1,13 +1,26 @@
 {
   "schemaVersion": 2,
   "packageName": "com.naqaa.naqaa_app",
-  "versionCode": 35,
-  "versionName": "2.0.0",
-  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v2.0.0/naqaa-2.0.0.apk",
-  "sha256": "dcd29df2662c367bd1fe57e331c5f27db9e22ebb53ff637d6129938f257e0db3",
-  "sizeBytes": 134442421,
+  "versionCode": 36,
+  "versionName": "2.1.0",
+  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v2.1.0/naqaa-2.1.0.apk",
+  "sha256": "e00175098a1750d038d0fd445493b3445c226cf00eb10a5f83803d1896da7a9b",
+  "sizeBytes": 166828701,
   "minSdk": 24,
-  "notes": "شكل جديد لكل الشاشات، بداية جديدة، أصوات جديدة، والحيوانات اتجددت",
+  "notes": "لعبة العصاية السحرية: ارسمي أي حاجة وتبقى حقيقية وملونة، قسم أغاني، قصص بتتحرك، ألعاب حرة جديدة، وبنات بوش جديد",
   "mandatory": false,
-  "publishedAt": "2026-12-24T12:50:42Z"
+  "publishedAt": "2026-12-25T06:49:58Z",
+  "notesAr": "لعبة العصاية السحرية: ارسمي أي حاجة وتبقى حقيقية وملونة، قسم أغاني، قصص بتتحرك، ألعاب حرة جديدة، وبنات بوش جديد",
+  "notesEn": "Magic wand game: draw anything and it becomes real, a songs section, living stories, new free toys and new girls",
+  "patches": [
+    {
+      "from_version": 35,
+      "to_version": 36,
+      "patch_url": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v2.1.0/patch-35-36.bin",
+      "patch_size": 50145256,
+      "patch_sha256": "5100b25a251cbf598ed734c86ea2bacf70b752c11fc98d32795cd4f75549a790",
+      "target_apk_sha256": "e00175098a1750d038d0fd445493b3445c226cf00eb10a5f83803d1896da7a9b",
+      "from_apk_sha256": "dcd29df2662c367bd1fe57e331c5f27db9e22ebb53ff637d6129938f257e0db3"
+    }
+  ]
 }
