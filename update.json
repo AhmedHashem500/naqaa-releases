@@ -1,26 +1,26 @@
 {
   "schemaVersion": 2,
   "packageName": "com.naqaa.naqaa_app",
-  "versionCode": 38,
-  "versionName": "2.1.2",
-  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v2.1.2/naqaa-2.1.2.apk",
-  "sha256": "04437855dcaaa08a27c3bd753336a9f6d517eead04e49a70508ec19bcec39380",
-  "sizeBytes": 166515025,
+  "versionCode": 39,
+  "versionName": "2.1.3",
+  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v2.1.3/naqaa-2.1.3.apk",
+  "sha256": "ece9623df230b438e7a515912af41c2aa3d0762b797a80032db48a2e90995fcc",
+  "sizeBytes": 166510269,
   "minSdk": 24,
-  "notes": "صوت القصة مش بيقطع لما تلمس الشاشة، وفتح القفل بقى أسرع",
+  "notes": "رسالة التحديث بقت أوضح وقت التثبيت",
   "mandatory": false,
-  "publishedAt": "2026-12-26T09:16:23Z",
-  "notesAr": "صوت القصة مش بيقطع لما تلمس الشاشة، وفتح القفل بقى أسرع",
-  "notesEn": "Story voice no longer stops when the screen is touched, and locks open faster",
+  "publishedAt": "2026-12-26T18:01:27Z",
+  "notesAr": "رسالة التحديث بقت أوضح وقت التثبيت",
+  "notesEn": "Clearer update message while installing",
   "patches": [
     {
-      "from_version": 37,
-      "to_version": 38,
-      "patch_url": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v2.1.2/patch-37-38.bin",
-      "patch_size": 5168592,
-      "patch_sha256": "d034606bf2bdaf785a066a39f6dd0f56d9f85b4df3371ef94438ee4e4cc80f07",
-      "target_apk_sha256": "04437855dcaaa08a27c3bd753336a9f6d517eead04e49a70508ec19bcec39380",
-      "from_apk_sha256": "b97e609bea8937d9dab7359310b253c904238b38c2593982496a033d727a521c"
+      "from_version": 38,
+      "to_version": 39,
+      "patch_url": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v2.1.3/patch-38-39.bin",
+      "patch_size": 8169876,
+      "patch_sha256": "a6e8b5e16722e497b7c8d0de0222634dca28111ae6dbdaf95f89e848965bb01a",
+      "target_apk_sha256": "ece9623df230b438e7a515912af41c2aa3d0762b797a80032db48a2e90995fcc",
+      "from_apk_sha256": "04437855dcaaa08a27c3bd753336a9f6d517eead04e49a70508ec19bcec39380"
     }
   ]
 }
