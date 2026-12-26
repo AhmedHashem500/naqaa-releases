@@ -1,26 +1,26 @@
 {
   "schemaVersion": 2,
   "packageName": "com.naqaa.naqaa_app",
-  "versionCode": 37,
-  "versionName": "2.1.1",
-  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v2.1.1/naqaa-2.1.1.apk",
-  "sha256": "b97e609bea8937d9dab7359310b253c904238b38c2593982496a033d727a521c",
-  "sizeBytes": 166509757,
+  "versionCode": 38,
+  "versionName": "2.1.2",
+  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v2.1.2/naqaa-2.1.2.apk",
+  "sha256": "04437855dcaaa08a27c3bd753336a9f6d517eead04e49a70508ec19bcec39380",
+  "sizeBytes": 166515025,
   "minSdk": 24,
-  "notes": "الأغاني كلها اتغنّت من جديد بنطق مظبوط وبتبدأ عالكلام علطول، وقصة النجمة بتغنّي الأغنية الجديدة، ورقم 2 و6 في بكتب بإيدي بالطريقة العادية",
+  "notes": "صوت القصة مش بيقطع لما تلمس الشاشة، وفتح القفل بقى أسرع",
   "mandatory": false,
-  "publishedAt": "2026-12-25T16:44:56Z",
-  "notesAr": "الأغاني كلها اتغنّت من جديد بنطق مظبوط وبتبدأ عالكلام علطول، وقصة النجمة بتغنّي الأغنية الجديدة، ورقم 2 و6 في بكتب بإيدي بالطريقة العادية",
-  "notesEn": "All songs sung again with the right pronunciation and starting on the first word, the star story sings the new song, and numbers 2 and 6 are written the plain way",
+  "publishedAt": "2026-12-26T09:16:23Z",
+  "notesAr": "صوت القصة مش بيقطع لما تلمس الشاشة، وفتح القفل بقى أسرع",
+  "notesEn": "Story voice no longer stops when the screen is touched, and locks open faster",
   "patches": [
     {
-      "from_version": 36,
-      "to_version": 37,
-      "patch_url": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v2.1.1/patch-36-37.bin",
-      "patch_size": 17156624,
-      "patch_sha256": "d0b69ce7b757d43f934f9deb069a39b42b2f4c3978445c5f2717fefa96c08ec9",
-      "target_apk_sha256": "b97e609bea8937d9dab7359310b253c904238b38c2593982496a033d727a521c",
-      "from_apk_sha256": "e00175098a1750d038d0fd445493b3445c226cf00eb10a5f83803d1896da7a9b"
+      "from_version": 37,
+      "to_version": 38,
+      "patch_url": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v2.1.2/patch-37-38.bin",
+      "patch_size": 5168592,
+      "patch_sha256": "d034606bf2bdaf785a066a39f6dd0f56d9f85b4df3371ef94438ee4e4cc80f07",
+      "target_apk_sha256": "04437855dcaaa08a27c3bd753336a9f6d517eead04e49a70508ec19bcec39380",
+      "from_apk_sha256": "b97e609bea8937d9dab7359310b253c904238b38c2593982496a033d727a521c"
     }
   ]
 }
