@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "packageName": "com.naqaa.family",
+  "versionCode": 39,
+  "versionName": "2.1.3",
+  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/family-v2.1.3/abdo-2.1.3.apk",
+  "sha256": "64a94bae3960a5bafcff0e91f400caa9aaf31cda6101d94aa757aebc38cb44f8",
+  "sizeBytes": 169904420,
+  "minSdk": 24,
+  "notes": "أول نسخة لأطفال العيلة",
+  "mandatory": false,
+  "publishedAt": "2026-12-29T15:56:11Z",
+  "notesAr": "أول نسخة لأطفال العيلة",
+  "notesEn": "First family version"
+}
