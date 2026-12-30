@@ -1,26 +1,26 @@
 {
   "schemaVersion": 2,
   "packageName": "com.naqaa.naqaa_app",
-  "versionCode": 40,
-  "versionName": "2.2.0",
-  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v2.2.0/naqaa-2.2.0.apk",
-  "sha256": "b447b301feb09e9ceeebf01f4a95d0bd5eaa4f04e483179acf007b0a21d169e5",
-  "sizeBytes": 171146580,
+  "versionCode": 41,
+  "versionName": "2.3.0",
+  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v2.3.0/naqaa-2.3.0.apk",
+  "sha256": "ec5d57dd0583dd46b7e394183f2433dc78a2348197bc2d0a7f316590fd1e1627",
+  "sizeBytes": 171156200,
   "minSdk": 24,
-  "notes": "العصاية السحرية بقت ترسم من غير نت",
+  "notes": "شكل جديد لشاشة التحديث",
   "mandatory": false,
-  "publishedAt": "2026-12-30T03:01:30Z",
-  "notesAr": "العصاية السحرية بقت ترسم من غير نت",
-  "notesEn": "The magic wand now works without internet",
+  "publishedAt": "2026-12-30T21:18:18Z",
+  "notesAr": "شكل جديد لشاشة التحديث",
+  "notesEn": "A new look for the update screen",
   "patches": [
     {
-      "from_version": 39,
-      "to_version": 40,
-      "patch_url": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v2.2.0/patch-39-40.bin",
-      "patch_size": 19079488,
-      "patch_sha256": "205d84fe5c8d67afa5c9c655575b99263ddb70d4a2b667b5050353047d49c9ff",
-      "target_apk_sha256": "b447b301feb09e9ceeebf01f4a95d0bd5eaa4f04e483179acf007b0a21d169e5",
-      "from_apk_sha256": "ece9623df230b438e7a515912af41c2aa3d0762b797a80032db48a2e90995fcc"
+      "from_version": 40,
+      "to_version": 41,
+      "patch_url": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v2.3.0/patch-40-41.bin",
+      "patch_size": 5281036,
+      "patch_sha256": "3f67f381284c47f0246af6a9c65ccc96edcbbd2a324de10e014f1bc4b52fc847",
+      "target_apk_sha256": "ec5d57dd0583dd46b7e394183f2433dc78a2348197bc2d0a7f316590fd1e1627",
+      "from_apk_sha256": "b447b301feb09e9ceeebf01f4a95d0bd5eaa4f04e483179acf007b0a21d169e5"
     }
   ]
 }
