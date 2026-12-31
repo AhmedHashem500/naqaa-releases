@@ -1,26 +1,26 @@
 {
   "schemaVersion": 2,
   "packageName": "com.naqaa.family",
-  "versionCode": 41,
-  "versionName": "2.3.0",
-  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/family-v2.3.0/abdo-2.3.0.apk",
-  "sha256": "5d54f68df64774b67fc625e77dab55e897e9e3be9f2ba6f17d2727a45806b1c2",
-  "sizeBytes": 171108404,
+  "versionCode": 42,
+  "versionName": "2.4.0",
+  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/family-v2.4.0/abdo-2.4.0.apk",
+  "sha256": "5ef24501201f730d9530751574bb9474d507b8ec64c6c5fbb76ee79172c4c93f",
+  "sizeBytes": 171156055,
   "minSdk": 24,
-  "notes": "شكل جديد لشاشة التحديث",
+  "notes": "قائمة بكل الإصدارات وزر للتحديث التلقائي",
   "mandatory": false,
-  "publishedAt": "2026-12-30T21:30:03Z",
-  "notesAr": "شكل جديد لشاشة التحديث",
-  "notesEn": "A new look for the update screen",
+  "publishedAt": "2026-12-31T02:56:28Z",
+  "notesAr": "قائمة بكل الإصدارات وزر للتحديث التلقائي",
+  "notesEn": "A list of every version and a switch for automatic updates",
   "patches": [
     {
-      "from_version": 40,
-      "to_version": 41,
-      "patch_url": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/family-v2.3.0/patch-40-41.bin",
-      "patch_size": 5268640,
-      "patch_sha256": "565403b502338d6030b248a680ed9763ee08f65912a9419b13e8ca0901bf768e",
-      "target_apk_sha256": "5d54f68df64774b67fc625e77dab55e897e9e3be9f2ba6f17d2727a45806b1c2",
-      "from_apk_sha256": "fa8ab2074455c84ea2bf7963b4ec56fbe7fd0af8aeb7f75d10b89503411fb708"
+      "from_version": 41,
+      "to_version": 42,
+      "patch_url": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/family-v2.4.0/patch-41-42.bin",
+      "patch_size": 8330900,
+      "patch_sha256": "48cf371ccf0d304b614fd0c10724a9fd93c72c6ac59974923cd9073b5ca1b351",
+      "target_apk_sha256": "5ef24501201f730d9530751574bb9474d507b8ec64c6c5fbb76ee79172c4c93f",
+      "from_apk_sha256": "5d54f68df64774b67fc625e77dab55e897e9e3be9f2ba6f17d2727a45806b1c2"
     }
   ]
 }
