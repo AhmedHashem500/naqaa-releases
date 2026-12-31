@@ -1,26 +1,26 @@
 {
   "schemaVersion": 2,
   "packageName": "com.naqaa.family",
-  "versionCode": 42,
-  "versionName": "2.4.0",
-  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/family-v2.4.0/abdo-2.4.0.apk",
-  "sha256": "5ef24501201f730d9530751574bb9474d507b8ec64c6c5fbb76ee79172c4c93f",
-  "sizeBytes": 171156055,
+  "versionCode": 43,
+  "versionName": "2.5.0",
+  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/family-v2.5.0/abdo-2.5.0.apk",
+  "sha256": "5fc88557868f0fdfb99b3dadf80c47061bb8246b0ffce55109dd377983aa480a",
+  "sizeBytes": 185457695,
   "minSdk": 24,
-  "notes": "قائمة بكل الإصدارات وزر للتحديث التلقائي",
+  "notes": "عبده بيتكلم، وحكاية حياته في تمن قصص، وبيته الجديد",
   "mandatory": false,
-  "publishedAt": "2026-12-31T02:56:28Z",
-  "notesAr": "قائمة بكل الإصدارات وزر للتحديث التلقائي",
-  "notesEn": "A list of every version and a switch for automatic updates",
+  "publishedAt": "2026-12-31T10:59:12Z",
+  "notesAr": "عبده بيتكلم، وحكاية حياته في تمن قصص، وبيته الجديد",
+  "notesEn": "Talking Abdo, his life in eight stories, his new house",
   "patches": [
     {
-      "from_version": 41,
-      "to_version": 42,
-      "patch_url": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/family-v2.4.0/patch-41-42.bin",
-      "patch_size": 8330900,
-      "patch_sha256": "48cf371ccf0d304b614fd0c10724a9fd93c72c6ac59974923cd9073b5ca1b351",
-      "target_apk_sha256": "5ef24501201f730d9530751574bb9474d507b8ec64c6c5fbb76ee79172c4c93f",
-      "from_apk_sha256": "5d54f68df64774b67fc625e77dab55e897e9e3be9f2ba6f17d2727a45806b1c2"
+      "from_version": 42,
+      "to_version": 43,
+      "patch_url": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/family-v2.5.0/patch-42-43.bin",
+      "patch_size": 19594776,
+      "patch_sha256": "46b13205335fdd5662e4d436318a15b34c731159876e36e4e412d64b6ceeda0e",
+      "target_apk_sha256": "5fc88557868f0fdfb99b3dadf80c47061bb8246b0ffce55109dd377983aa480a",
+      "from_apk_sha256": "5ef24501201f730d9530751574bb9474d507b8ec64c6c5fbb76ee79172c4c93f"
     }
   ]
 }
