@@ -1,26 +1,26 @@
 {
   "schemaVersion": 2,
   "packageName": "com.naqaa.naqaa_app",
-  "versionCode": 41,
-  "versionName": "2.3.0",
-  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v2.3.0/naqaa-2.3.0.apk",
-  "sha256": "ec5d57dd0583dd46b7e394183f2433dc78a2348197bc2d0a7f316590fd1e1627",
-  "sizeBytes": 171156200,
+  "versionCode": 42,
+  "versionName": "2.4.0",
+  "apkUrl": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v2.4.0/naqaa-2.4.0.apk",
+  "sha256": "4eec6738ca96346cfba2a55c230ffbd2a1da8acbebaa497ab499aa392f15d1ae",
+  "sizeBytes": 171197255,
   "minSdk": 24,
-  "notes": "شكل جديد لشاشة التحديث",
+  "notes": "قائمة بكل الإصدارات وزر للتحديث التلقائي",
   "mandatory": false,
-  "publishedAt": "2026-12-30T21:18:18Z",
-  "notesAr": "شكل جديد لشاشة التحديث",
-  "notesEn": "A new look for the update screen",
+  "publishedAt": "2026-12-31T02:16:46Z",
+  "notesAr": "قائمة بكل الإصدارات وزر للتحديث التلقائي",
+  "notesEn": "A list of every version and a switch for automatic updates",
   "patches": [
     {
-      "from_version": 40,
-      "to_version": 41,
-      "patch_url": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v2.3.0/patch-40-41.bin",
-      "patch_size": 5281036,
-      "patch_sha256": "3f67f381284c47f0246af6a9c65ccc96edcbbd2a324de10e014f1bc4b52fc847",
-      "target_apk_sha256": "ec5d57dd0583dd46b7e394183f2433dc78a2348197bc2d0a7f316590fd1e1627",
-      "from_apk_sha256": "b447b301feb09e9ceeebf01f4a95d0bd5eaa4f04e483179acf007b0a21d169e5"
+      "from_version": 41,
+      "to_version": 42,
+      "patch_url": "https://github.com/AhmedHashem500/naqaa-releases/releases/download/v2.4.0/patch-41-42.bin",
+      "patch_size": 8334756,
+      "patch_sha256": "69cd8c674dbb649ac0413250d2c59a083e16ed484e9bb18e240bf0b2a081321f",
+      "target_apk_sha256": "4eec6738ca96346cfba2a55c230ffbd2a1da8acbebaa497ab499aa392f15d1ae",
+      "from_apk_sha256": "ec5d57dd0583dd46b7e394183f2433dc78a2348197bc2d0a7f316590fd1e1627"
     }
   ]
 }
